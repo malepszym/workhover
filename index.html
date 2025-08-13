@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>work — hover underline</title>
+    <!-- Google Font: Archivo Black -->
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: transparent; /* keep it transparent for Canva */
+      }
+      .c-embed { display: inline-block; }
+      .hover-text {
+        display: inline-block;
+        position: relative;
+        font-family: 'Archivo Black', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        font-size: 64px;
+        line-height: 1.1;
+        color: #111;
+        margin: 0;
+        cursor: pointer;
+      }
+      .hover-text::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        width: 0%;
+        height: 4px;
+        background-color: currentColor;
+        transition: width .25s ease;
+      }
+      .hover-text:hover::after { width: 100%; }
+      body { display: inline-block; }
+    </style>
+  </head>
+  <body>
+    <div class="c-embed">
+      <p class="hover-text">work</p>
+    </div>
+  </body>
+</html>
